@@ -1,7 +1,7 @@
 {
   "baseline": "2026-09-26",
-  "updated": "2026-12-23T12:27:38Z",
-  "scan": "21 de dezembro de 2026",
+  "updated": "2026-12-28T11:51:35Z",
+  "scan": "28 de dezembro de 2026",
   "versions": {
     "4k-software-4k-downloader": "6.6.4",
     "access-agility-wifi-scanner": "2026.2.35179.0",
@@ -23,7 +23,7 @@
     "any-video-downloader-pro": "10.5.8",
     "armortools-home": "26.12.1",
     "armortools-professional": "26.12.1",
-    "ascomp-keyctrl-professional": "2.203",
+    "ascomp-keyctrl-professional": "2.204",
     "athas-code-editor": "0.21.3",
     "ascomp-backup-maker": "8.411",
     "bazarr": "1.6.3",
@@ -43,7 +43,7 @@
     "dismtools": "0.9.261220",
     "display-driver-uninstaller": "18.1.6.4",
     "double-commander": "1.2.12",
-    "drail-anyrail": "7.22.4",
+    "drail-anyrail": "7.25",
     "spaqi-eagle-pdf-editor": "1.9.7",
     "ebook-converter-bundle": "3.26.11216.458",
     "eigent-ai": "1.0.11",
@@ -58,12 +58,12 @@
     "filesearch-pro": "2.7.0",
     "freemake-converter-4": "6.1.0.2",
     "fungible": "1.10.0",
-    "mikf-gallery-dl": "1.32.22",
+    "mikf-gallery-dl": "1.32.23",
     "gilisoft-audio-editor": "3.5",
     "gitdesktop": "0.17.1",
     "gnucash": "5.17",
     "goodsync": "12.12.1.1",
-    "google-chrome-canary": "161.0.8218.0",
+    "google-chrome-canary": "162.0.8243.1",
     "guinpinsoft-makemkv": "2.0.0",
     "helicon": "0.21.0",
     "hsx-nanovisuality": "1.0.3",
@@ -73,8 +73,8 @@
     "intraweb": "16.2.7",
     "advanced-systemcare-ultimate": "18.5.0.120",
     "killerpdf": "2.0.0",
-    "koodo-reader": "2.4.9",
-    "anton-reshetov-masscode": "6.4.0",
+    "koodo-reader": "2.5.1",
+    "anton-reshetov-masscode": "6.5.1",
     "moneyspire-desktop": "2027 v27.0.2",
     "krystian-mouzi": "0.3.0",
     "multi-commander": "16.6.0.3245",
@@ -83,9 +83,9 @@
     "my-tube-software-tubedownload-pro": "7.6.7",
     "nas-maschine": "3.7.2",
     "ncored": "2026.3.0",
-    "edulq-net-monitor-for-employees": "6.7.10",
+    "edulq-net-monitor-for-employees": "6.8.2",
     "nevercenter-camerabag": "2027.0",
-    "neverwrite": "0.8.16",
+    "neverwrite": "0.8.17",
     "nostr-vpn": "4.1.27",
     "ntopology": "6.6.2",
     "nub": "0.11.5",
@@ -108,7 +108,7 @@
     "patrizio-bekerle-qown-notes": "26.12.10",
     "quitter-addiction-recovery-tracker": "1.1.89",
     "radiant-photo": "2.2.1.1053",
-    "room-arranger": "12.0.0.904",
+    "room-arranger": "12.1.0.906",
     "sandboxie": "5.74.2",
     "sandboxie-plus": "1.19.2",
     "schoolhouse-test-professional-edition": "6.1.215.0",
@@ -209,7 +209,7 @@
     "brave-browser": "1.101.67",
     "kitware-cmake-for-windows": "4.5.2",
     "tung-huynh-screenbox-media-player": "0.25.1",
-    "jan-de-dobbeleer-oh-my-posh": "33.4.2",
+    "jan-de-dobbeleer-oh-my-posh": "33.4.4",
     "foundry-376-mailspring": "2.0.2",
     "volker-kohaupt-vokoscreenng": "4.11.0",
     "mrv2-mrviewer": "1.8.9",
@@ -253,7 +253,7 @@
     "opera-gx": "142.0.6098.52",
     "iriun-webcam-for-windows": "2.9.11",
     "dingvideo-dingcaster": "8.5.1",
-    "sejin-chun-imagine": "2.8.3",
+    "sejin-chun-imagine": "2.8.4",
     "tiger-api-client": "0.9.0",
     "renomee": "0.4.1",
     "4dmaxon-studio-0001": "2026.4",
@@ -267,9 +267,9 @@
     "coolutils-pdf-combine": "4.2.0.225-187",
     "cyrobo-clean-space": "2026 v727",
     "cyrobo-clean-space-free": "728",
-    "evernote": "11.46.5.37908",
+    "evernote": "11.48.3.55384",
     "microsoft-clipchamp": "4.7.10030.0",
-    "snaptube-downloader": "8.4.8",
+    "snaptube-downloader": "8.4.10",
     "tabstick": "3.0.0",
     "adguard": "8.0.5",
     "bitwarden": "2026.11.2",
@@ -307,7 +307,7 @@
     "android-studio": "2026.2.3.7",
     "winzenith": "1.3.5",
     "logmein-hamachi": "2.4.0.87",
-    "google-chrome": "159.0.8154.59",
+    "google-chrome": "159.0.8154.108",
     "dns-hop": "2.4.10",
     "allan-chain-sane-break": "0.10.8",
     "skyjake-lagrange": "2.0.6",
@@ -323,7 +323,7 @@
     "pvsyst-premium": "8.1.8.49527",
     "pdf-annotator": "10.0.0.1016",
     "securesoft-p7s-signer": "10.5",
-    "lansweeper": "13.1.1.3",
+    "lansweeper": "13.2.0.2",
     "disk-sorter": "18.4.16",
     "chris-pc-ram-booster": "7.26.1203",
     "advanced-renamer-free": "4.29.1",
@@ -427,13 +427,13 @@
     "camera-raw-0032": "19.1",
     "maxthon-browser": "7.5.3.5000",
     "slack": "4.53.304",
-    "delta-chat": "2.69.1",
+    "delta-chat": "2.73.1",
     "git-for-windows": "2.56.1",
     "advent-development-kudu": "3.17.0",
     "chansort": "2026-09-28",
     "evoto-ai": "8.1.0-422",
     "freecad": "26.3",
-    "ruben-picview": "5.3.0",
+    "ruben-picview": "5.3.1",
     "gohugoio-hugo": "0.172.3",
     "prism-launcher": "12.0.0",
     "zoom-player-max": "23.0.2",
@@ -473,13 +473,13 @@
     "aescripts-sandbox": "3.1.1",
     "aescripts-mb-liquid-glass": "1.6.0",
     "aescripts-folder-fanatic": "1.1.4",
-    "aescripts-edge-controller": "1.1.0",
+    "aescripts-edge-controller": "1.1.1",
     "aescripts-aep-transplant": "1.3.0",
     "linkly-ai": "1.9.0",
     "perfecttunes": "2026.09.25",
     "bluegrams-vividl-video-downloader-0002": "0.10.0",
     "linqpad-premium": "9.12.5",
-    "leawo-prof-media": "13.0.2.0",
+    "leawo-prof-media": "13.0.2.3",
     "kls-backup": "2027 v15.0.0.8",
     "irix-hdr-pro": "3.0.2",
     "hetman-uneraser": "7.6",
@@ -494,7 +494,7 @@
     "fast-video-cataloger": "10.6.3.0",
     "ascomp-easy-slideshow-professional": "2.203",
     "ajay-bura-cinny": "5.0.3",
-    "reqable": "3.3.19",
+    "reqable": "3.3.20",
     "pdfcompressor-cl": "1.4.13",
     "gilisoft-ai-toolkit": "11.1",
     "dropcompress": "1.3.4",
@@ -548,7 +548,7 @@
     "key-metric-duplicate-file-detective": "8.1.62",
     "digital-bigmo-skinworks": "2026.10.1",
     "coolutils-total-image-converter": "8.5.0.374",
-    "bitsum-parkcontrol": "6.0.2.30",
+    "bitsum-parkcontrol": "6.1.0.12",
     "phoenix-code-editor": "5.5.13",
     "saber-handwritten-notes": "1.38.0",
     "francois-jacquet-rosariosis": "13.0.4",
@@ -623,11 +623,11 @@
     "laughingbird-software-the-graphics-creator": "1.4.21",
     "gibbscam-0001": "27.0.45.0",
     "antidote": "4.1",
-    "hepta-platforms-heptabase": "1.119.3",
-    "hister": "0.22.0",
+    "hepta-platforms-heptabase": "1.120.1",
+    "hister": "0.23.0",
     "ente-photos": "2.0.0",
     "control-d": "1.5.13",
-    "minitool-moviemaker": "9.0",
+    "minitool-moviemaker": "9.1",
     "bluebubbles": "2.1.6",
     "wechat-for-windows": "4.2.1",
     "lore-version-control": "0.16.0",
@@ -644,7 +644,7 @@
     "microsoft-powertoys-for-windows-10": "0.102.3290.0",
     "malwarebytes-support-tool": "2.0.2.1265",
     "xanasoft-majorprivacy": "0.101.0",
-    "capcut": "9.9.0.4252",
+    "capcut": "10.1.0.4336",
     "sdf-r-gpu-powered-sdf-tools": "17.0.1",
     "superhive-market-cg-flow-pro-particles": "5.5.3",
     "aescripts-swift-slides": "1.2.0",
@@ -673,7 +673,7 @@
     "pdf-password-remover-by-cisdem": "2.5.0",
     "ck-pdf-unlocker": "8.4.7",
     "cisdem-pdf-compressor": "3.5.0",
-    "chief-architect-premier": "28.2.1.14",
+    "chief-architect-premier": "X18 v28.3.0.79",
     "xiaomi-mimo-code": "0.1.18",
     "passbolt": "2.15.0",
     "tacit-dynamics-foldersync": "2.17.0",
@@ -684,7 +684,7 @@
     "ddev": "1.25.6",
     "realvnc-server": "7.19.1",
     "aandyprogram-scrawler": "2026.11.8.0",
-    "cherry-studio": "2.2.7",
+    "cherry-studio": "2.2.11",
     "adelvo-mixdesk-x": "1.42.055",
     "adelvo-dp-directors-plan": "1.42.221",
     "github-for-desktop": "4.0.1",
@@ -754,7 +754,7 @@
     "hitmanpro-alert": "3.22.1.2081",
     "free-download-manager": "6.37.0.7199",
     "xj-fast-video-cutter-joiner": "7.3.2",
-    "ascomp-f-rename": "3.002",
+    "ascomp-f-rename": "3.003",
     "ggdesk-data-ctrl-electrical": "27.0.0",
     "cloanto-c64-forever": "11.3.5",
     "uvk-ultra-virus-killer": "11.10.29",
@@ -828,7 +828,7 @@
     "builtbybel-bloatynosy": "1.12.10",
     "wondershare-pdfelement": "13.0.13.4598",
     "wondershare-uniconverter-0001": "18.0.7.89",
-    "robin-youtube-video-downloader": "7.5.32",
+    "robin-youtube-video-downloader": "7.6.7",
     "r-wipe-and-clean": "20.0.2583",
     "teamviewer": "15.84.6",
     "microsoft-office-2021-2024": "2024",
@@ -902,7 +902,7 @@
     "chaos-envision": "1.8.1",
     "chaos-vantage": "3.5.0",
     "chemtable-soft-organizer": "11.0",
-    "conceptworld-corporation-filezo": "6.0.22",
+    "conceptworld-corporation-filezo": "6.0.23",
     "coolmuster-android-assistant": "6.4.96",
     "cpu-z": "3.02.1",
     "craft-anything": "0.7.0",
@@ -932,9 +932,9 @@
     "ismyhdok": "4.64",
     "kaizen-asset-manager": "4.11.3003",
     "lastpass": "5.4.6.1572",
-    "ldplayer": "14.0.39",
+    "ldplayer": "14.0.41.1",
     "lynx-share": "0.1.34",
-    "macrorit-data-wiper": "8.9.2",
+    "macrorit-data-wiper": "8.9.5",
     "magix-acid": "2026.0.0.26",
     "magnet-axiom": "10.1.0.48673",
     "matchware-mindview": "9.0.61114",
@@ -994,7 +994,7 @@
     "ab-download-manager": "1.12.0",
     "abelssoft-youtube-song-downloader": "2027 v27.0",
     "jan-goyvaerts-acetext": "4.4.2",
-    "activepresenter": "10.7.0",
+    "activepresenter": "10.7.1",
     "ad-fastreporter-pro": "26.10.30",
     "wintools-addleds": "2.0.0.8",
     "adguard-home": "1.0.2",
@@ -1023,12 +1023,12 @@
     "aescripts-compresizer": "1.2.0",
     "aescripts-dreamglare": "1.1.1",
     "aescripts-face-3d": "2 v2.0.1",
-    "aescripts-flowr": "1.1.0",
+    "aescripts-flowr": "1.2.0",
     "aescripts-fractal-volume": "1.1",
     "aescripts-gpudog-deep": "1.5.2",
     "aescripts-icondock": "1.04",
     "aescripts-instantrecipe": "1.0.1",
-    "aescripts-davide-boscolo-kease": "2.4.5",
+    "aescripts-davide-boscolo-kease": "2.5.2",
     "aescripts-lightwrap": "1.1.2",
     "aescripts-magictoolbar": "2.4.7",
     "aescripts-mate-for-ae": "2.5.0",
@@ -1048,7 +1048,7 @@
     "aescripts-torn-paper": "1.1",
     "aescripts-voicelab": "0.0.3",
     "canva-affinity-0001": "3.3.4.5118",
-    "ai-aquarium-screensaver": "1.9.1",
+    "ai-aquarium-screensaver": "2.0.0",
     "megaj-ai-ebook-to-audio-converter": "1.1.30",
     "bytesweavers-ai-file-organizer-pro": "2.0.4",
     "ai-image-object-replacer-pro": "2.0.0",
@@ -1111,16 +1111,16 @@
     "enscape3d-0001": "4.22.0.1361",
     "chapterforge": "1.0.30.1",
     "charles-proxy": "5.2.4",
-    "chatto": "0.6.1",
+    "chatto": "0.6.2",
     "video-converter-by-cisdem": "7.1.0.7100",
     "ck-image-and-pdf-reducer": "5.0.1",
     "filemaker": "26.1.1.54",
     "classroom-spy": "5.8.1",
-    "close-all-windows": "6.2",
+    "close-all-windows": "7.0",
     "code4ward-royal-ts": "7.4.51113",
     "constly": "4.22.2",
     "coolmuster-android-eraser": "4.1.36",
-    "coolmuster-mobile-transfer": "5.0.37",
+    "coolmuster-mobile-transfer": "5.0.41",
     "corel-paintshop-pro-ultimate": "25.3.0.16",
     "creality-print": "7.3.3",
     "cryptsync": "1.4.12",
@@ -1146,7 +1146,7 @@
     "ekahau-ai-pro": "11.9.6",
     "eltima-cloudmounter": "3.9.2207",
     "emjysoft-photo-reducer": "6.4",
-    "enpass-password-manager": "6.12.8.2751",
+    "enpass-password-manager": "6.14.0.2871",
     "exif-pilot": "6.29.2",
     "f6cte-multipsk": "4.54",
     "fabulatech-usb-for-remote-desktop": "6.5.0.0",
@@ -1164,14 +1164,14 @@
     "alex-xu-flyenv": "4.21.2",
     "foldermove": "4.0.0",
     "fonelab-data-retriever": "3.1.6",
-    "fotosketcher": "4.80",
+    "fotosketcher": "4.90",
     "franzis-dive-1-professional": "2.24.04489",
     "franzis-dive-video-1-professional": "2.24.04489",
     "freecommander-xe": "2026.957",
     "freetube": "0.26.1",
     "ftpie-pro": "2026.12.1",
-    "furmark2": "2.11.0.4",
-    "gammadyne-centurion-setup": "52.0",
+    "furmark2": "2.12.0",
+    "gammadyne-centurion-setup": "53.0",
     "gammadyne-serlog": "24.0",
     "garmin-express": "8.0.2",
     "gdzsoft-desktopup": "2.0.3",
@@ -1179,7 +1179,7 @@
     "gilisoft-audio-recorder": "15.3",
     "gilisoft-screen-recorder": "13.7",
     "gimp": "3.2.8",
-    "devlint-gitwand": "3.15.1",
+    "devlint-gitwand": "3.15.4",
     "glary-utilities-free": "6.51.0.55",
     "glasswire-firewall": "3.11.1164",
     "gogs": "0.14.4",
@@ -1271,7 +1271,7 @@
     "mkvtoolnix": "104.0",
     "mobikin-assistant-for-android": "5.4.67",
     "mobikin-eraser-for-android": "5.1.28",
-    "mobikin-transfer-for-mobile": "6.0.24",
+    "mobikin-transfer-for-mobile": "6.0.28",
     "modbus-slave": "11.0.1.2656",
     "modern-csv": "2.4.6",
     "mountain-duck": "5.5.0.30172",
@@ -1299,7 +1299,7 @@
     "networkmanager": "2026.12.18.0",
     "newfiletime": "8.38",
     "ninja-ripper": "2.21",
-    "nirlauncher-package": "1.30.27",
+    "nirlauncher-package": "1.30.28",
     "niubi-tech-partition-editor": "11.6",
     "nmap-security-scanner": "7.993",
     "nsl-tech-autosql": "1.6.4",
@@ -1312,7 +1312,7 @@
     "oando-diskimage-premium": "23.2.26060",
     "oo-safeerase": "22.2.26210",
     "obscura-vpn": "1.188",
-    "obsidian-canvas": "1.15.1",
+    "obsidian-canvas": "1.16.2",
     "ocenaudio": "3.22.4",
     "octoparse": "10.3.0",
     "office-tool-plus": "11.10.32",
@@ -1324,7 +1324,7 @@
     "openvpn": "2.7.10",
     "operant-peak-spectroscopy": "4.00.578",
     "hellzerg-optimizer": "17.5",
-    "orama-interactive-pixelorama": "1.2.4",
+    "orama-interactive-pixelorama": "1.2.5",
     "ortmann-pixel-art-designer": "8.0.5",
     "equialitie-ouisync": "0.9.5",
     "panopreter": "4.0.1.4",
@@ -1525,7 +1525,7 @@
     "intuit-quickbooks": "2024 v24.0 R22",
     "k-lite-codec-pack-11-mega": "20.2.0",
     "macrium-reflect-x-winpe": "10.0.8989",
-    "mediahuman-youtube-to-mp3-converter": "3.9.24 (0511)",
+    "mediahuman-youtube-to-mp3-converter": "3.9.25 (2112)",
     "microstation-powerdraft": "10.11.00.36",
     "mythicsoft-filelocator": "3569",
     "niubi-partition-editor-technician-winpe": "11.6.0",
@@ -1593,8 +1593,8 @@
     "deskcalc": "11.3.1",
     "dbforge-studio-for-oracle": "2026.3.66",
     "dbforge-studio-for-sql-server": "2026.3.66",
-    "drive-snapshot": "1.52.0.25849",
-    "drive-snapshot-winpe": "1.52.0.25849",
+    "drive-snapshot": "1.52.0.26936",
+    "drive-snapshot-winpe": "1.52.0.26936",
     "ef-checksum-manager": "26.11",
     "ef-commander": "26.12",
     "ef-duplicate-files-manager": "26.11",
@@ -1616,7 +1616,7 @@
     "e-line-ventures-gamestar-mechanic": "Latest",
     "gilisoft-file-lock": "16.0",
     "gopeed": "2.0.0",
-    "gsyncit-for-microsoft-outlook": "5.8.54",
+    "gsyncit-for-microsoft-outlook": "5.8.55",
     "hagel-du-meter": "10.1",
     "ham-radio": "6.10.0.290",
     "hdat2": "7.7",
@@ -1642,7 +1642,7 @@
     "localsend": "1.19.1",
     "minitool-partition-wizard": "14.0",
     "minitool-partition-wizard-technician": "14.0",
-    "mobikin-assistant-for-ios": "4.0.7",
+    "mobikin-assistant-for-ios": "4.0.10",
     "monkfish-xml-software-xml-blueprint": "23.20261125",
     "mornye-desktop": "5.5.5",
     "movavi-video-converter-0001": "24.6.0",
@@ -1658,7 +1658,7 @@
     "open-codesign": "0.4.0",
     "opencadstudio": "2026.49",
     "passmark-memtest86-free": "12.0.1010",
-    "passmark-memtest86": "11.7.2000",
+    "passmark-memtest86": "12.0.1010",
     "perfectxl-source-inspector": "1.0.4",
     "pi-agent": "1.10.0",
     "picocrypt": "3.0",
@@ -1669,7 +1669,7 @@
     "progecad": "27.0.6.11",
     "quiet-markdown": "0.2.15",
     "nenad-hrg-ramagic": "1.41",
-    "realvoice-pro": "1.5.7",
+    "realvoice-pro": "1.34.3",
     "maxon-redshift-renderer-0014": "2026.5.0",
     "rj-texted": "16.69.0",
     "scanscore-professional": "3.5.1",
@@ -1737,7 +1737,7 @@
     "iptv-player-zero": "1.9.64",
     "iwin-movie-maker": "11.0.1.1",
     "izotope-photon": "2027.0.18",
-    "koboldcpp": "1.126.2",
+    "koboldcpp": "1.127.1",
     "magic-file-renamer-pro": "8.1.5",
     "midas-nfx": "2026 R1 2026.10.12",
     "musike": "1.6.0",
@@ -1858,7 +1858,7 @@
     "game-backup-monitor": "1.4.6",
     "gammadyne-mailer": "75.0",
     "geek-uninstaller": "1.6.1.201",
-    "genymobile-scrcpy": "5.1",
+    "genymobile-scrcpy": "5.2",
     "geovia-surpac": "8.0.47125.0",
     "ghostscript": "10.08.1",
     "gilisoft-audio-converter-ripper": "9.8.0",
@@ -1899,12 +1899,12 @@
     "jetbrains-kotlin": "2.5.0",
     "jonathan-kamens-send-later": "10.8.2",
     "jonathan-mercier-ganady-actiona": "3.11.5",
-    "jv16-powertools": "9.0.0.1583",
+    "jv16-powertools": "9.0.0.1594",
     "kaspersky-rescue-disk": "26.0.7.0",
     "kaspersky-virus-removal-tool": "26.0.6.0",
     "kharitonov-soft-layout-indicator": "3.4.1.26249",
     "logfusion": "7.3",
-    "lore-forge": "2.0.3",
+    "lore-forge": "2.0.5",
     "materialcraft": "0.5.0",
     "materialise-magics": "30.0.3.26",
     "merging-pyramix-virtual-studio": "16.1.0",
@@ -1935,7 +1935,7 @@
     "rain-cleaner-pro-0001": "2.26.0",
     "ransome-sleek-todo": "2.3.0",
     "regexbuddy": "5.1.0",
-    "responsively-app": "2.0.0",
+    "responsively-app": "2.0.1",
     "revo-registry-cleaner-free": "2.2.9",
     "revo-registry-cleaner-pro": "2.2.9",
     "revo-uninstaller": "5.5.6",
@@ -2137,7 +2137,52 @@
     "reuschtools-fakedrivecheck": "4.79",
     "smartsystemmenu": "2.34.1",
     "the-sz-spencer": "1.38",
-    "winsystemharden": "1.5.2"
+    "winsystemharden": "1.5.2",
+    "abelssoft-filefusion": "2027 v9.01.80965",
+    "aescripts-aftercodecs": "1.12.3",
+    "aescripts-atlas": "1.5.0",
+    "aescripts-creator-max": "2.7.1",
+    "aescripts-face-director": "1.11.18",
+    "aescripts-grid-engine-pro": "1.2.0",
+    "aescripts-signal": "1.5.14",
+    "blender-market-tal-hershko-animation-layers": "2.4.5",
+    "chemtable-files-inspector": "5.0",
+    "chris-pc-cpu-booster": "3.26.1203",
+    "chris-pc-game-booster": "7.26.1203",
+    "crystalmaker": "11.7.5.300",
+    "deflemask": "2.0.6",
+    "efficient-elements-for-communications": "3.2.10.0",
+    "fastpctools-fast-screen-recorder": "2.1.0.28",
+    "focus-magic": "7.001",
+    "hanewin-nfs-server": "1.2.71",
+    "hwinfo64-pro": "8.70.6150",
+    "itop-easy-desktop": "5.0.0.403",
+    "jan-hovancik-stretchly": "1.23.0",
+    "launchy": "3.0.8",
+    "luxion-keyshot": "2026.4.0 v15.3.0.20",
+    "mailbird": "4.39.2",
+    "mathworks-matlab-0001": "R2026b 26.2.0.3386108",
+    "mobikin-whatsapp-recovery-for-ios": "3.1.5",
+    "mp3jam": "1.1.6.16",
+    "omidsoft-pc-timer": "19.90",
+    "pingplotter": "5.28.3.1510",
+    "rainmeter": "5.0.2 Build 5423",
+    "rare-launcher": "1.12.0.246",
+    "rons-data-edit-pro-0001": "2026.12.18.1033",
+    "rons-data-stream-pro-0001": "2026.12.18.1033",
+    "rons-file-wrangler-pro": "2026.12.18.1033",
+    "samsung-usb-drivers-for-mobile-phones": "1.9.9.0",
+    "servolutions-multisendcon": "3.4.0",
+    "servolutions-popcon-pro": "4.11.3",
+    "stacher-video-downloader": "7.1.14",
+    "superhive-market-glukoz-uvpackmaster": "4.2.0",
+    "superhive-market-haseeb-ahmed-noise-nodes": "0.8.6",
+    "superhive-market-surfacepsycho": "0.11.0",
+    "superhive-market-vjaceslavt-simply-wrap-pro": "2.5.2.1",
+    "systweak-duplicate-files-fixer": "2.0.1.3809",
+    "thermosientific-amira-avizo-3d": "2026.1",
+    "wireguard-ivpn": "3.17.1",
+    "wise-system-monitor": "2.0.1.380"
   },
   "add": [
     [
@@ -7347,6 +7392,342 @@
       "Tiny11 (26300.10253)",
       "utilitarios",
       0
+    ],
+    [
+      "advance-steel-addon-for-autodesk-autocad-0022",
+      "Advance Steel Addon  for Autodesk AutoCAD",
+      "2027.0.1",
+      "Advance Steel Addon  for Autodesk AutoCAD (2027.0.1)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-ae-downver",
+      "Aescripts AE DownVer",
+      "2.0",
+      "Aescripts AE DownVer (2.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-audiofx",
+      "Aescripts AudioFx",
+      "1.0",
+      "Aescripts AudioFx (1.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-axon",
+      "Aescripts AXON",
+      "1.0.0",
+      "Aescripts AXON (1.0.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-baker",
+      "Aescripts Baker",
+      "1.0.0",
+      "Aescripts Baker (1.0.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-bezier-node",
+      "Aescripts Bezier Node",
+      "1.5.7.1",
+      "Aescripts Bezier Node (1.5.7.1)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-cartoon-moblur",
+      "Aescripts Cartoon Moblur",
+      "1.6.3.1",
+      "Aescripts Cartoon Moblur (1.6.3.1)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-color-barcode",
+      "Aescripts Color Barcode",
+      "1.0.0",
+      "Aescripts Color Barcode (1.0.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-digit-fiddler",
+      "Aescripts Digit Fiddler",
+      "1.4.3",
+      "Aescripts Digit Fiddler (1.4.3)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-dropical",
+      "Aescripts Dropical",
+      "1.0.0",
+      "Aescripts Dropical (1.0.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-dublab",
+      "Aescripts DubLab",
+      "0.0.1",
+      "Aescripts DubLab (0.0.1)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-fraction",
+      "Aescripts Fraction",
+      "1.2.0",
+      "Aescripts Fraction (1.2.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-genlock",
+      "Aescripts GenLock",
+      "1.2.2",
+      "Aescripts GenLock (1.2.2)",
+      "video",
+      0
+    ],
+    [
+      "aescripts-group-therapy",
+      "Aescripts Group Therapy",
+      "4.3.1",
+      "Aescripts Group Therapy (4.3.1)",
+      "design",
+      0
+    ],
+    [
+      "aescripts-kease-for-blender",
+      "Aescripts Kease for Blender",
+      "0.9.1",
+      "Aescripts Kease for Blender (0.9.1)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-mp4-alpha-converter",
+      "Aescripts MP4 Alpha Converter",
+      "2.0.0",
+      "Aescripts MP4 Alpha Converter (2.0.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-relative-autofade",
+      "Aescripts Relative AutoFade",
+      "1.0.0",
+      "Aescripts Relative AutoFade (1.0.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-scroll-looper",
+      "Aescripts Scroll Looper",
+      "1.0",
+      "Aescripts Scroll Looper (1.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-selector-rebind",
+      "Aescripts Selector Rebind",
+      "1.0.0",
+      "Aescripts Selector Rebind (1.0.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-shortcuts-not-working",
+      "Aescripts Shortcuts NOT WORKING",
+      "1.2.15",
+      "Aescripts Shortcuts NOT WORKING (1.2.15)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-textbox2",
+      "Aescripts TextBox2 v",
+      "1.2.7",
+      "Aescripts TextBox2 v (1.2.7)",
+      "utilitarios",
+      0
+    ],
+    [
+      "aescripts-wedge",
+      "Aescripts Wedge",
+      "1.03",
+      "Aescripts Wedge (1.03)",
+      "utilitarios",
+      0
+    ],
+    [
+      "beauty-retouching-tools-plugin-for-photoshop",
+      "Beauty Retouching Tools  Plugin for Photoshop",
+      "5.2",
+      "Beauty Retouching Tools  Plugin for Photoshop (5.2)",
+      "utilitarios",
+      0
+    ],
+    [
+      "blender-addon-anime-building-and-city-generator",
+      "Blender Addon - Anime Building and City Generator",
+      "1.9.5",
+      "Blender Addon - Anime Building and City Generator (1.9.5)",
+      "utilitarios",
+      0
+    ],
+    [
+      "edm-ghost-production-phantomic-0002",
+      "EDM Ghost Production Phantomic",
+      "1.1.1",
+      "EDM Ghost Production Phantomic (1.1.1)",
+      "utilitarios",
+      0
+    ],
+    [
+      "gilisoft-dupfiles-cleaner",
+      "GiliSoft DupFiles Cleaner",
+      "1.0.0",
+      "GiliSoft DupFiles Cleaner (1.0.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "kali-linux",
+      "Kali Linux",
+      "2026.4",
+      "Kali Linux (2026.4)",
+      "utilitarios",
+      0
+    ],
+    [
+      "lumabar",
+      "Lumabar",
+      "1.2.38",
+      "Lumabar (1.2.38)",
+      "utilitarios",
+      0
+    ],
+    [
+      "modern-registry-editor",
+      "Modern Registry Editor",
+      "0.3.0",
+      "Modern Registry Editor (0.3.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "mouse-axis-locker",
+      "Mouse Axis Locker",
+      "1.0.1",
+      "Mouse Axis Locker (1.0.1)",
+      "utilitarios",
+      0
+    ],
+    [
+      "octane-render-for-cinema-4d",
+      "Octane Render  for Cinema 4D",
+      "2027.1.2.0.5",
+      "Octane Render  for Cinema 4D (2027.1.2.0.5)",
+      "utilitarios",
+      0
+    ],
+    [
+      "octane-render-for-houdini",
+      "Octane Render v for Houdini",
+      "2027.1.0.0",
+      "Octane Render v for Houdini (2027.1.0.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "skin-tone-plugin-for-photoshop",
+      "Skin Tone v Plugin for Photoshop",
+      "1",
+      "Skin Tone v Plugin for Photoshop (1)",
+      "utilitarios",
+      0
+    ],
+    [
+      "superhive-market-anime-hair-maker",
+      "Superhive Market - Anime Hair Maker",
+      "1.6.2",
+      "Superhive Market - Anime Hair Maker (1.6.2)",
+      "utilitarios",
+      0
+    ],
+    [
+      "superhive-market-cloth-designer",
+      "Superhive Market - Cloth Designer",
+      "1.8.1",
+      "Superhive Market - Cloth Designer (1.8.1)",
+      "utilitarios",
+      0
+    ],
+    [
+      "superhive-market-curve-facefilled-pro",
+      "Superhive Market - Curve Facefilled Pro",
+      "1.2.3",
+      "Superhive Market - Curve Facefilled Pro (1.2.3)",
+      "utilitarios",
+      0
+    ],
+    [
+      "superhive-market-dynamic-flow",
+      "Superhive Market - Dynamic Flow",
+      "0.0.3",
+      "Superhive Market - Dynamic Flow (0.0.3)",
+      "utilitarios",
+      0
+    ],
+    [
+      "superhive-market-fabric-simulation",
+      "Superhive Market - Fabric Simulation",
+      "1.0.0",
+      "Superhive Market - Fabric Simulation (1.0.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "superhive-market-floaty-panels",
+      "Superhive Market - Floaty Panels",
+      "1.0.5",
+      "Superhive Market - Floaty Panels (1.0.5)",
+      "utilitarios",
+      0
+    ],
+    [
+      "superhive-market-meshworks",
+      "Superhive Market - MeshWorks",
+      "1.0",
+      "Superhive Market - MeshWorks (1.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "superhive-market-patchgap",
+      "Superhive Market - PatchGAP",
+      "0.20.6",
+      "Superhive Market - PatchGAP (0.20.6)",
+      "utilitarios",
+      0
+    ],
+    [
+      "superhive-market-rbdlab",
+      "Superhive Market - RBDLab",
+      "1.6.7",
+      "Superhive Market - RBDLab (1.6.7)",
+      "utilitarios",
+      0
     ]
   ],
   "bumps": [
@@ -7391,6 +7772,11 @@
       "2027 v26.00.79832"
     ],
     [
+      "abelssoft-filefusion",
+      "8.0.61188",
+      "2027 v9.01.80965"
+    ],
+    [
       "abelssoft-youtube-song-downloader",
       "26.20",
       "2027 v27.0"
@@ -7414,6 +7800,11 @@
       "active-disk-editor",
       "26.1.3",
       "27.0.0"
+    ],
+    [
+      "activepresenter",
+      "10.7.0",
+      "10.7.1"
     ],
     [
       "adelvo-dp-directors-plan",
@@ -7486,9 +7877,29 @@
       "1.3.4"
     ],
     [
+      "aescripts-aftercodecs",
+      "1.12.2",
+      "1.12.3"
+    ],
+    [
       "aescripts-ai-point-tracker",
       "1.0.0",
       "1.0.2"
+    ],
+    [
+      "aescripts-atlas",
+      "1.4.0",
+      "1.5.0"
+    ],
+    [
+      "aescripts-creator-max",
+      "2.1.1",
+      "2.7.1"
+    ],
+    [
+      "aescripts-davide-boscolo-kease",
+      "2.4.5",
+      "2.5.2"
     ],
     [
       "aescripts-demult",
@@ -7499,6 +7910,26 @@
       "aescripts-dresser",
       "1.0.7",
       "1.1.1"
+    ],
+    [
+      "aescripts-edge-controller",
+      "1.1.0",
+      "1.1.1"
+    ],
+    [
+      "aescripts-face-director",
+      "1.11.0",
+      "1.11.18"
+    ],
+    [
+      "aescripts-flowr",
+      "1.1.0",
+      "1.2.0"
+    ],
+    [
+      "aescripts-grid-engine-pro",
+      "1.1.0",
+      "1.2.0"
     ],
     [
       "aescripts-hydrochrome",
@@ -7546,9 +7977,19 @@
       "1.1.1"
     ],
     [
+      "aescripts-signal",
+      "1.2.3",
+      "1.5.14"
+    ],
+    [
       "agisoft-metashape",
       "2.4.0.23632",
       "2.4.0.23689"
+    ],
+    [
+      "ai-aquarium-screensaver",
+      "1.9.1",
+      "2.0.0"
     ],
     [
       "aiarty-image-enhancer",
@@ -7641,6 +8082,11 @@
       "4.35"
     ],
     [
+      "anton-reshetov-masscode",
+      "6.4.0",
+      "6.5.1"
+    ],
+    [
       "anydesk",
       "9.8.5",
       "9.8.6"
@@ -7684,6 +8130,16 @@
       "ascendara",
       "12.4.0",
       "12.4.2"
+    ],
+    [
+      "ascomp-f-rename",
+      "3.002",
+      "3.003"
+    ],
+    [
+      "ascomp-keyctrl-professional",
+      "2.203",
+      "2.204"
     ],
     [
       "ascomp-secure-eraser",
@@ -7801,6 +8257,11 @@
       "26.11"
     ],
     [
+      "bitsum-parkcontrol",
+      "6.0.2.30",
+      "6.1.0.12"
+    ],
+    [
       "blackmagic-design-fusion-studio-0033",
       "21.2.1",
       "21.2.2"
@@ -7824,6 +8285,11 @@
       "blender-market-haughtygrayalien-simplebake",
       "2.9.14",
       "2.9.17"
+    ],
+    [
+      "blender-market-tal-hershko-animation-layers",
+      "2.3.4",
+      "2.4.5"
     ],
     [
       "bondware-poser",
@@ -7906,6 +8372,11 @@
       "3.3.4.5118"
     ],
     [
+      "capcut",
+      "9.9.0.4252",
+      "10.1.0.4336"
+    ],
+    [
       "caprocket",
       "2.3.0",
       "2.4.0"
@@ -7941,6 +8412,36 @@
       "1.25.0"
     ],
     [
+      "chatto",
+      "0.6.1",
+      "0.6.2"
+    ],
+    [
+      "chemtable-files-inspector",
+      "4.55",
+      "5.0"
+    ],
+    [
+      "cherry-studio",
+      "2.2.7",
+      "2.2.11"
+    ],
+    [
+      "chief-architect-premier",
+      "28.2.1.14",
+      "X18 v28.3.0.79"
+    ],
+    [
+      "chris-pc-cpu-booster",
+      "3.26.0812",
+      "3.26.1203"
+    ],
+    [
+      "chris-pc-game-booster",
+      "7.26.0812",
+      "7.26.1203"
+    ],
+    [
       "chrispc-videotube-downloader",
       "15.26.1210",
       "15.26.1217"
@@ -7961,6 +8462,11 @@
       "11.3.5"
     ],
     [
+      "close-all-windows",
+      "6.2",
+      "7.0"
+    ],
+    [
       "codebridge-lispr",
       "1.39",
       "1.40"
@@ -7974,6 +8480,11 @@
       "codeshellmanager",
       "0.11.0",
       "2.0.0"
+    ],
+    [
+      "conceptworld-corporation-filezo",
+      "6.0.22",
+      "6.0.23"
     ],
     [
       "constly",
@@ -7999,6 +8510,11 @@
       "coolmuster-iphone-sms-contacts-recovery",
       "5.0.19",
       "5.1.5"
+    ],
+    [
+      "coolmuster-mobile-transfer",
+      "5.0.37",
+      "5.0.41"
     ],
     [
       "coolutils-pdf-combine",
@@ -8054,6 +8570,11 @@
       "cryptomator-for-windows",
       "1.19.7",
       "1.20.0"
+    ],
+    [
+      "crystalmaker",
+      "11.5.1.300",
+      "11.7.5.300"
     ],
     [
       "cutting-optimization-pro",
@@ -8136,6 +8657,16 @@
       "3.1.0"
     ],
     [
+      "deflemask",
+      "1.2.0",
+      "2.0.6"
+    ],
+    [
+      "delta-chat",
+      "2.69.1",
+      "2.73.1"
+    ],
+    [
       "deminimis-minimal-firewall",
       "2.9.3",
       "2.9.6"
@@ -8144,6 +8675,11 @@
       "desktop-calendar",
       "3.33.327.9847",
       "3.34.330.9911"
+    ],
+    [
+      "devlint-gitwand",
+      "3.15.1",
+      "3.15.4"
     ],
     [
       "dhanush-s-tidywindow",
@@ -8201,9 +8737,24 @@
       "26.12.1"
     ],
     [
+      "drail-anyrail",
+      "7.22.4",
+      "7.25"
+    ],
+    [
       "dreamweaver-0009",
       "2021 (v21.8.2.15995)",
       "2021 (v21.8.3.16011)"
+    ],
+    [
+      "drive-snapshot",
+      "1.52.0.25849",
+      "1.52.0.26936"
+    ],
+    [
+      "drive-snapshot-winpe",
+      "1.52.0.25849",
+      "1.52.0.26936"
     ],
     [
       "duet-display",
@@ -8281,9 +8832,19 @@
       "6.1.1091"
     ],
     [
+      "edulq-net-monitor-for-employees",
+      "6.7.10",
+      "6.8.2"
+    ],
+    [
       "ef-commander",
       "26.11",
       "26.12"
+    ],
+    [
+      "efficient-elements-for-communications",
+      "3.1.1100.0",
+      "3.2.10.0"
     ],
     [
       "egle-audio-suite",
@@ -8311,6 +8872,11 @@
       "11.0.1953"
     ],
     [
+      "enpass-password-manager",
+      "6.12.8.2751",
+      "6.14.0.2871"
+    ],
+    [
       "enrique-lozano-monekin",
       "10.3.0",
       "11.0.0"
@@ -8334,6 +8900,11 @@
       "euro-office",
       "9.3.8",
       "9.3.10"
+    ],
+    [
+      "evernote",
+      "11.46.5.37908",
+      "11.48.3.55384"
     ],
     [
       "everythingtoolbar",
@@ -8371,6 +8942,11 @@
       "5.12.1"
     ],
     [
+      "fastpctools-fast-screen-recorder",
+      "2.1.0.19",
+      "2.1.0.28"
+    ],
+    [
       "ffmpeg-forge",
       "4.1",
       "4.2"
@@ -8391,6 +8967,11 @@
       "26.12.20"
     ],
     [
+      "focus-magic",
+      "6.24",
+      "7.001"
+    ],
+    [
       "fontlab",
       "9.1.9829",
       "9.2.9832"
@@ -8404,6 +8985,11 @@
       "fort-firewall",
       "3.21.7",
       "3.22.0"
+    ],
+    [
+      "fotosketcher",
+      "4.80",
+      "4.90"
     ],
     [
       "foundry-376-mailspring",
@@ -8431,9 +9017,19 @@
       "7.2.1"
     ],
     [
+      "furmark2",
+      "2.11.0.4",
+      "2.12.0"
+    ],
+    [
       "galaxy-buds-app",
       "5.2.0",
       "6.0.0"
+    ],
+    [
+      "gammadyne-centurion-setup",
+      "52.0",
+      "53.0"
     ],
     [
       "garmin-express",
@@ -8444,6 +9040,11 @@
       "geekbench-pro",
       "7.1.0",
       "7.1.2"
+    ],
+    [
+      "genymobile-scrcpy",
+      "5.1",
+      "5.2"
     ],
     [
       "genymotion",
@@ -8501,9 +9102,14 @@
       "2.41.2"
     ],
     [
+      "google-chrome",
+      "159.0.8154.59",
+      "159.0.8154.108"
+    ],
+    [
       "google-chrome-canary",
       "161.0.8216.0",
-      "161.0.8218.0"
+      "162.0.8243.1"
     ],
     [
       "google-drive",
@@ -8514,6 +9120,11 @@
       "greenfish-icon-editor-pro",
       "4.5",
       "4.6"
+    ],
+    [
+      "gsyncit-for-microsoft-outlook",
+      "5.8.54",
+      "5.8.55"
     ],
     [
       "guru-hat-serverhat",
@@ -8546,6 +9157,11 @@
       "3.1.29"
     ],
     [
+      "hanewin-nfs-server",
+      "1.2.70",
+      "1.2.71"
+    ],
+    [
       "hdclone",
       "17.0.0.5",
       "17.0.1.1"
@@ -8569,6 +9185,11 @@
       "hendrik-zettlr",
       "4.11.0",
       "4.11.1"
+    ],
+    [
+      "hepta-platforms-heptabase",
+      "1.119.3",
+      "1.120.1"
     ],
     [
       "herotools-openwispr",
@@ -8621,9 +9242,19 @@
       "2.0.2"
     ],
     [
+      "hister",
+      "0.22.0",
+      "0.23.0"
+    ],
+    [
       "http-logs-viewer",
       "7.50",
       "7.60"
+    ],
+    [
+      "hwinfo64-pro",
+      "8.60.6120",
+      "8.70.6150"
     ],
     [
       "hydrus",
@@ -8676,6 +9307,11 @@
       "2.9.11"
     ],
     [
+      "itop-easy-desktop",
+      "4.5.0.349",
+      "5.0.0.403"
+    ],
+    [
       "jakub-melka-pdf4qt",
       "1.7.1.0",
       "1.7.2.0"
@@ -8684,6 +9320,16 @@
       "jalbum",
       "42.2",
       "43.0"
+    ],
+    [
+      "jan-de-dobbeleer-oh-my-posh",
+      "33.4.2",
+      "33.4.4"
+    ],
+    [
+      "jan-hovancik-stretchly",
+      "1.22.1",
+      "1.23.0"
     ],
     [
       "jangafx-embergen-enterprise",
@@ -8709,6 +9355,11 @@
       "jriver-media-center",
       "36.0.57",
       "36.0.63"
+    ],
+    [
+      "jv16-powertools",
+      "9.0.0.1583",
+      "9.0.0.1594"
     ],
     [
       "karaosoft-karma",
@@ -8766,9 +9417,19 @@
       "2027 v15.0.0.8"
     ],
     [
+      "koboldcpp",
+      "1.126.2",
+      "1.127.1"
+    ],
+    [
       "koimsurai-arke",
       "0.12.2",
       "0.13.2"
+    ],
+    [
+      "koodo-reader",
+      "2.4.9",
+      "2.5.1"
     ],
     [
       "kotato-all-video-downloader",
@@ -8786,9 +9447,29 @@
       "2.22.0.855"
     ],
     [
+      "lansweeper",
+      "13.1.1.3",
+      "13.2.0.2"
+    ],
+    [
+      "launchy",
+      "2.5",
+      "3.0.8"
+    ],
+    [
+      "ldplayer",
+      "14.0.39",
+      "14.0.41.1"
+    ],
+    [
       "le-tan-vnote",
       "4.17.0",
       "4.18.0"
+    ],
+    [
+      "leawo-prof-media",
+      "13.0.2.0",
+      "13.0.2.3"
     ],
     [
       "leo-khoa-laragon",
@@ -8836,6 +9517,11 @@
       "2026.8.1050085"
     ],
     [
+      "lore-forge",
+      "2.0.3",
+      "2.0.5"
+    ],
+    [
       "lore-version-control",
       "0.15.0",
       "0.16.0"
@@ -8856,9 +9542,19 @@
       "1.1.3"
     ],
     [
+      "luxion-keyshot",
+      "2024.3 v13.2.1.1",
+      "2026.4.0 v15.3.0.20"
+    ],
+    [
       "lyric-video-creator",
       "6.7.0",
       "7.0.0"
+    ],
+    [
+      "macrorit-data-wiper",
+      "8.9.2",
+      "8.9.5"
     ],
     [
       "macrorit-partition-expert",
@@ -8869,6 +9565,11 @@
       "magic-photo-recovery",
       "7.2",
       "7.4"
+    ],
+    [
+      "mailbird",
+      "3.0.32",
+      "4.39.2"
     ],
     [
       "malwarebytes-support-tool",
@@ -8896,6 +9597,11 @@
       "2027 v22.3.0.240"
     ],
     [
+      "mathworks-matlab-0001",
+      "25.2.0.2998904",
+      "R2026b 26.2.0.3386108"
+    ],
+    [
       "maxthon-browser",
       "7.5.3.4800",
       "7.5.3.5000"
@@ -8909,6 +9615,11 @@
       "media-player-codec-pack",
       "5.5.6",
       "5.6.1"
+    ],
+    [
+      "mediahuman-youtube-to-mp3-converter",
+      "3.9.24 (0511)",
+      "3.9.25 (2112)"
     ],
     [
       "mediainfo",
@@ -8931,6 +9642,11 @@
       "1.25.3521.0"
     ],
     [
+      "mikf-gallery-dl",
+      "1.32.22",
+      "1.32.23"
+    ],
+    [
       "mini-diarium",
       "0.10.0",
       "0.10.1"
@@ -8939,6 +9655,11 @@
       "minimal-image-viewer",
       "2.0.5",
       "2.0.7"
+    ],
+    [
+      "minitool-moviemaker",
+      "9.0",
+      "9.1"
     ],
     [
       "mister-download-manager",
@@ -8956,9 +9677,24 @@
       "5.4.67"
     ],
     [
+      "mobikin-assistant-for-ios",
+      "4.0.7",
+      "4.0.10"
+    ],
+    [
       "mobikin-doctor-for-ios",
       "4.3.48",
       "5.0.14"
+    ],
+    [
+      "mobikin-transfer-for-mobile",
+      "6.0.24",
+      "6.0.28"
+    ],
+    [
+      "mobikin-whatsapp-recovery-for-ios",
+      "2.0.19",
+      "3.1.5"
     ],
     [
       "moneyspire-desktop",
@@ -8989,6 +9725,11 @@
       "mozilla-firefox",
       "162.0",
       "162.0.1"
+    ],
+    [
+      "mp3jam",
+      "1.1.6.14",
+      "1.1.6.16"
     ],
     [
       "mp3tag",
@@ -9041,6 +9782,11 @@
       "2026.12.18.0"
     ],
     [
+      "neverwrite",
+      "0.8.16",
+      "0.8.17"
+    ],
+    [
       "nextcloud-files",
       "35.0.5",
       "35.0.6"
@@ -9059,6 +9805,11 @@
       "nexus-mod-manager",
       "0.93.17",
       "0.93.18"
+    ],
+    [
+      "nirlauncher-package",
+      "1.30.27",
+      "1.30.28"
     ],
     [
       "nirsoft-produkey",
@@ -9126,6 +9877,11 @@
       "3.8.1146"
     ],
     [
+      "obsidian-canvas",
+      "1.15.1",
+      "1.16.2"
+    ],
+    [
       "ocbase-occt",
       "17.2.7",
       "18.0.0"
@@ -9154,6 +9910,11 @@
       "ollama",
       "0.40.23",
       "0.40.25"
+    ],
+    [
+      "omidsoft-pc-timer",
+      "19.10",
+      "19.90"
     ],
     [
       "on1-photo-raw",
@@ -9196,6 +9957,11 @@
       "2025 v18.2.20261203"
     ],
     [
+      "orama-interactive-pixelorama",
+      "1.2.4",
+      "1.2.5"
+    ],
+    [
       "ortmann-cross-stitch-designer",
       "7.8.4.777",
       "8.0.5"
@@ -9219,6 +9985,11 @@
       "paseo-ai",
       "0.21.5",
       "0.22.2"
+    ],
+    [
+      "passmark-memtest86",
+      "11.7.2000",
+      "12.0.1010"
     ],
     [
       "passmark-memtest86-free",
@@ -9264,6 +10035,11 @@
       "ping-tracer",
       "2.2",
       "2.2.1"
+    ],
+    [
+      "pingplotter",
+      "5.27.13.1461",
+      "5.28.3.1510"
     ],
     [
       "plexim-plecs-standalone",
@@ -9371,6 +10147,21 @@
       "2.26.0"
     ],
     [
+      "rainmeter",
+      "4.5.26 Build 3894",
+      "5.0.2 Build 5423"
+    ],
+    [
+      "rare-launcher",
+      "1.10.11.201",
+      "1.12.0.246"
+    ],
+    [
+      "realvoice-pro",
+      "1.5.7",
+      "1.34.3"
+    ],
+    [
       "reclaim-time-focusme",
       "8.2.3.7",
       "8.2.5.4"
@@ -9384,6 +10175,16 @@
       "reg-organizer",
       "9.94",
       "10.0.1"
+    ],
+    [
+      "reqable",
+      "3.3.19",
+      "3.3.20"
+    ],
+    [
+      "responsively-app",
+      "2.0.0",
+      "2.0.1"
     ],
     [
       "reuschtools-classicmenu",
@@ -9421,9 +10222,44 @@
       "5.0.162"
     ],
     [
+      "robin-youtube-video-downloader",
+      "7.5.32",
+      "7.6.7"
+    ],
+    [
+      "rons-data-edit-pro-0001",
+      "2026.8.12.1301",
+      "2026.12.18.1033"
+    ],
+    [
+      "rons-data-stream-pro-0001",
+      "2026.7.20.748",
+      "2026.12.18.1033"
+    ],
+    [
+      "rons-file-wrangler-pro",
+      "2026.11.21.1213",
+      "2026.12.18.1033"
+    ],
+    [
       "rons-weblynx",
       "2026.12.10.1121",
       "2026.12.17.1007"
+    ],
+    [
+      "room-arranger",
+      "12.0.0.904",
+      "12.1.0.906"
+    ],
+    [
+      "ruben-picview",
+      "5.3.0",
+      "5.3.1"
+    ],
+    [
+      "samsung-usb-drivers-for-mobile-phones",
+      "1.9.5.0",
+      "1.9.9.0"
     ],
     [
       "sandboxie",
@@ -9474,6 +10310,21 @@
       "seelen-ui",
       "2.8.12",
       "2.8.13"
+    ],
+    [
+      "sejin-chun-imagine",
+      "2.8.3",
+      "2.8.4"
+    ],
+    [
+      "servolutions-multisendcon",
+      "3.3.1",
+      "3.4.0"
+    ],
+    [
+      "servolutions-popcon-pro",
+      "4.10.4",
+      "4.11.3"
     ],
     [
       "sharemouse-enterprise",
@@ -9551,6 +10402,11 @@
       "5.26"
     ],
     [
+      "snaptube-downloader",
+      "8.4.8",
+      "8.4.10"
+    ],
+    [
       "socialmediaapps-facebook-video-downloader",
       "8.6.3",
       "8.6.6"
@@ -9616,6 +10472,11 @@
       "19.88"
     ],
     [
+      "stacher-video-downloader",
+      "7.1.8",
+      "7.1.14"
+    ],
+    [
       "stardock-fences",
       "7.0",
       "7.01"
@@ -9666,6 +10527,16 @@
       "5.5.3"
     ],
     [
+      "superhive-market-glukoz-uvpackmaster",
+      "4.1.2",
+      "4.2.0"
+    ],
+    [
+      "superhive-market-haseeb-ahmed-noise-nodes",
+      "0.7.0",
+      "0.8.6"
+    ],
+    [
       "superhive-market-image-to-3d",
       "4.0",
       "5.2.3"
@@ -9691,6 +10562,16 @@
       "3.0.11"
     ],
     [
+      "superhive-market-surfacepsycho",
+      "0.10.4",
+      "0.11.0"
+    ],
+    [
+      "superhive-market-vjaceslavt-simply-wrap-pro",
+      "2.5.1",
+      "2.5.2.1"
+    ],
+    [
       "svo-webdesign-qr-code-creator",
       "7.8.1.4",
       "7.8.2"
@@ -9709,6 +10590,11 @@
       "sysinternals",
       "2026.11.5",
       "2026.12.15"
+    ],
+    [
+      "systweak-duplicate-files-fixer",
+      "1.2.1.1092",
+      "2.0.1.3809"
     ],
     [
       "t3-code",
@@ -9759,6 +10645,11 @@
       "the-sz-spencer",
       "1.37",
       "1.38"
+    ],
+    [
+      "thermosientific-amira-avizo-3d",
+      "2025.1.2",
+      "2026.1"
     ],
     [
       "ticktick-premium",
@@ -10116,9 +11007,19 @@
       "2026.14"
     ],
     [
+      "wireguard-ivpn",
+      "3.15.15",
+      "3.17.1"
+    ],
+    [
       "wireshark",
       "5.0.0",
       "5.0.1"
+    ],
+    [
+      "wise-system-monitor",
+      "1.5.3.127",
+      "2.0.1.380"
     ],
     [
       "wiztree",
@@ -10278,28 +11179,52 @@
   ],
   "added": [
     "adobe-lightroom-classic-0028",
+    "advance-steel-addon-for-autodesk-autocad-0022",
+    "aescripts-ae-downver",
     "aescripts-ae-easy-render",
+    "aescripts-audiofx",
     "aescripts-axeos",
+    "aescripts-axon",
+    "aescripts-baker",
+    "aescripts-bezier-node",
+    "aescripts-cartoon-moblur",
+    "aescripts-color-barcode",
+    "aescripts-digit-fiddler",
+    "aescripts-dropical",
+    "aescripts-dublab",
+    "aescripts-fraction",
+    "aescripts-genlock",
     "aescripts-grade-navigator",
+    "aescripts-group-therapy",
     "aescripts-hotmic",
     "aescripts-hsk-cblur",
+    "aescripts-kease-for-blender",
     "aescripts-ko-lanestroke",
     "aescripts-motion-brand-rules",
+    "aescripts-mp4-alpha-converter",
     "aescripts-overdrive",
     "aescripts-pbr-packer-and-ndo-lab",
     "aescripts-potato-aim",
     "aescripts-pure-color-transform",
     "aescripts-reelsearch",
+    "aescripts-relative-autofade",
     "aescripts-revision-conform",
+    "aescripts-scroll-looper",
+    "aescripts-selector-rebind",
+    "aescripts-shortcuts-not-working",
     "aescripts-stretch",
+    "aescripts-textbox2",
     "aescripts-towersmith",
+    "aescripts-wedge",
     "ai-audio-and-video-silence-remover-pro",
     "apsic-xbench",
     "arturia-mix-vocals",
     "ashampoo-pdf-pro-27",
     "audiobook-creator-ai",
     "autodesk-autocad-electrical-0008",
+    "beauty-retouching-tools-plugin-for-photoshop",
     "bim-acoustics-studio-for-revit",
+    "blender-addon-anime-building-and-city-generator",
     "blender-addon-metavector3d",
     "boxifier",
     "bs-foldercompare",
@@ -10307,22 +11232,30 @@
     "chcnav-geomatics-office",
     "cmissync",
     "crow-backup",
+    "edm-ghost-production-phantomic-0002",
     "emtec-zoc",
     "filee",
     "flexisign-pro",
     "flick-video-player",
     "ghostfile",
     "ghostshelf",
+    "gilisoft-dupfiles-cleaner",
     "human-anatomy-atlas",
     "igvision-fast-downloader",
     "imagerestoreai-premium",
     "input-observer",
+    "kali-linux",
     "kograde-suite",
     "lucas-chess-r",
+    "lumabar",
     "lunia-tech",
     "maxon-redshift-renderer-0016",
+    "modern-registry-editor",
     "motion-bro",
+    "mouse-axis-locker",
     "muse-0015",
+    "octane-render-for-cinema-4d",
+    "octane-render-for-houdini",
     "olived",
     "oneliverec",
     "prism-drums",
@@ -10331,17 +11264,27 @@
     "rscode",
     "sculta",
     "shadetube",
+    "skin-tone-plugin-for-photoshop",
     "superhive-market-ai-texturing",
+    "superhive-market-anime-hair-maker",
     "superhive-market-brickitect",
     "superhive-market-cardify",
+    "superhive-market-cloth-designer",
+    "superhive-market-curve-facefilled-pro",
+    "superhive-market-dynamic-flow",
+    "superhive-market-fabric-simulation",
     "superhive-market-fit-lattice",
+    "superhive-market-floaty-panels",
     "superhive-market-forest-generator",
     "superhive-market-formatswap",
     "superhive-market-handy-weight-edit",
     "superhive-market-librx",
+    "superhive-market-meshworks",
     "superhive-market-ngon-loop-select",
+    "superhive-market-patchgap",
     "superhive-market-polytailor",
     "superhive-market-procedural-fluid-simulators",
+    "superhive-market-rbdlab",
     "superhive-market-stylized-sky-world-generator",
     "superhive-market-stylized-tree-asset-generator",
     "superhive-market-the-amazing-spider-web-rig",
