@@ -1,6 +1,6 @@
 {
   "scan": "28 de dezembro de 2026",
-  "updated": "2026-12-28T11:51:35Z",
+  "updated": "2026-12-30T11:39:21Z",
   "ciclo": 16,
   "estado": "INCOMPLETO",
   "janela": {
@@ -62,6 +62,11 @@
       "ablaze-floorp-browser",
       "12.21.5",
       "12.21.6"
+    ],
+    [
+      "abviewer",
+      "14.0.0.14",
+      "16.3.0.2"
     ],
     [
       "accdbmerge",
@@ -142,6 +147,11 @@
       "advanced-systemcare",
       "19.6.0.238",
       "20.1.0.292"
+    ],
+    [
+      "advanced-systemcare-ultimate",
+      "18.5.0.120",
+      "19.0.0.31"
     ],
     [
       "advent-development-kudu",
@@ -1234,6 +1244,11 @@
       "3.16.48"
     ],
     [
+      "fineprint",
+      "12.36",
+      "12.40"
+    ],
+    [
       "flexense-sysgauge",
       "13.7.14",
       "13.8.26"
@@ -1399,6 +1414,11 @@
       "4.6"
     ],
     [
+      "greeting-card-factory-deluxe",
+      "27.0.0.11",
+      "27.0.0.13"
+    ],
+    [
       "gsyncit-for-microsoft-outlook",
       "5.8.54",
       "5.8.55"
@@ -1417,6 +1437,11 @@
       "hai-nguyen-mechvibes",
       "3.5.12",
       "3.5.13"
+    ],
+    [
+      "hallmark-card-studio",
+      "27.0.0.14",
+      "2027 v27.0.0.16"
     ],
     [
       "ham-radio",
@@ -1577,6 +1602,11 @@
       "iobit-advanced-systemcare-free",
       "19.6.0.238",
       "20.1.0.292"
+    ],
+    [
+      "iobit-malware-fighter",
+      "14.0.0.1766",
+      "14.1.0.1796"
     ],
     [
       "iriun-webcam-for-windows",
@@ -1834,9 +1864,19 @@
       "8.9.5"
     ],
     [
+      "macrorit-disk-scanner",
+      "7.1.3",
+      "8.0.2"
+    ],
+    [
       "macrorit-partition-expert",
       "9.1.0",
       "9.7"
+    ],
+    [
+      "macrorit-partition-extender",
+      "2.6.5",
+      "3.0.0"
     ],
     [
       "magic-photo-recovery",
@@ -1872,6 +1912,11 @@
       "masstube",
       "2027 v22.2.0.237",
       "2027 v22.3.0.240"
+    ],
+    [
+      "master-pdf-editor",
+      "5.9.99",
+      "5.10.01"
     ],
     [
       "mathworks-matlab-0001",
@@ -1912,6 +1957,11 @@
       "memu-android-emulator",
       "9.5.9",
       "9.6.0"
+    ],
+    [
+      "microsoft-powertoys-for-windows-10",
+      "0.102.3290.0",
+      "0.103.3551.0"
     ],
     [
       "microsoft-windows-terminal",
@@ -2054,6 +2104,11 @@
       "1.4.3.0"
     ],
     [
+      "nero-video",
+      "2.1.5.0",
+      "2027 v2.2.5.0"
+    ],
+    [
       "networkmanager",
       "2026.11.15.0",
       "2026.12.18.0"
@@ -2154,6 +2209,11 @@
       "3.8.1146"
     ],
     [
+      "object2vr",
+      "4.0.2",
+      "4.0.3"
+    ],
+    [
       "obsidian-canvas",
       "1.15.1",
       "1.16.2"
@@ -2197,6 +2257,11 @@
       "on1-photo-raw",
       "27.0.3.19492",
       "2027 v27.1.0.19610"
+    ],
+    [
+      "onecommander-pro",
+      "3.108.0",
+      "4.0.0.0"
     ],
     [
       "oo-shutup10",
@@ -2254,6 +2319,11 @@
       "3.5.0"
     ],
     [
+      "oxygen-xml-editor",
+      "26.0",
+      "29.0"
+    ],
+    [
       "p7s-viewer",
       "10.3",
       "10.5"
@@ -2284,6 +2354,11 @@
       "3.3.3"
     ],
     [
+      "pdffactory",
+      "9.36",
+      "9.40"
+    ],
+    [
       "pdq-deploy",
       "20.2.31",
       "20.2.32"
@@ -2292,6 +2367,11 @@
       "pdq-inventory",
       "20.2.31",
       "20.2.32"
+    ],
+    [
+      "pegasun-system-utilities",
+      "9.3.5",
+      "11.1.0"
     ],
     [
       "phaseone-capture-one",
@@ -2327,6 +2407,16 @@
       "power-user",
       "2611.1.1",
       "2612.1.0"
+    ],
+    [
+      "print-artist-gold",
+      "27.0.0.11",
+      "27.0.0.13"
+    ],
+    [
+      "print-artist-platinum",
+      "27.0.0.11",
+      "27.0.0.13"
     ],
     [
       "prodad-heroglyph",
@@ -2432,6 +2522,11 @@
       "rare-launcher",
       "1.10.11.201",
       "1.12.0.246"
+    ],
+    [
+      "realtek-hd-audio-drivers",
+      "6.0.9998.1",
+      "6.0.10026.1"
     ],
     [
       "realvoice-pro",
@@ -3768,6 +3863,14 @@
       0
     ],
     [
+      "ai-character-studio",
+      "AI Character Studio",
+      "2.0.1",
+      "AI Character Studio (2.0.1)",
+      "utilitarios",
+      0
+    ],
+    [
       "apsic-xbench",
       "ApSIC Xbench",
       "3.0.1622",
@@ -3928,6 +4031,14 @@
       0
     ],
     [
+      "freefall",
+      "Freefall",
+      "0.3.2",
+      "Freefall (0.3.2)",
+      "utilitarios",
+      0
+    ],
+    [
       "ghostfile",
       "GhostFile",
       "3.1.1",
@@ -4056,6 +4167,14 @@
       0
     ],
     [
+      "mr-office",
+      "MR Office",
+      "0.1.13",
+      "MR Office (0.1.13)",
+      "utilitarios",
+      0
+    ],
+    [
       "muse-0015",
       "Adobe Muse CC",
       "2018.1.1.6",
@@ -4096,6 +4215,22 @@
       0
     ],
     [
+      "openuu",
+      "OpenUU",
+      "0.13.0",
+      "OpenUU (0.13.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "pi-roam",
+      "Pi Roam",
+      "1.12.0",
+      "Pi Roam (1.12.0)",
+      "utilitarios",
+      0
+    ],
+    [
       "prism-drums",
       "Prism Drums",
       "1.0.00",
@@ -4109,6 +4244,14 @@
       "1.1.1",
       "PSPaudioware PSP N2O v (1.1.1)",
       "audio",
+      0
+    ],
+    [
+      "reveal-studio-upscaling-pro",
+      "Reveal Studio Upscaling PRO",
+      "1.0",
+      "Reveal Studio Upscaling PRO (1.0)",
+      "utilitarios",
       0
     ],
     [
@@ -4448,6 +4591,7 @@
     "aescripts-towersmith",
     "aescripts-wedge",
     "ai-audio-and-video-silence-remover-pro",
+    "ai-character-studio",
     "apsic-xbench",
     "arturia-mix-vocals",
     "ashampoo-pdf-pro-27",
@@ -4468,6 +4612,7 @@
     "filee",
     "flexisign-pro",
     "flick-video-player",
+    "freefall",
     "ghostfile",
     "ghostshelf",
     "gilisoft-dupfiles-cleaner",
@@ -4484,13 +4629,17 @@
     "modern-registry-editor",
     "motion-bro",
     "mouse-axis-locker",
+    "mr-office",
     "muse-0015",
     "octane-render-for-cinema-4d",
     "octane-render-for-houdini",
     "olived",
     "oneliverec",
+    "openuu",
+    "pi-roam",
     "prism-drums",
     "pspaudioware-psp-n2o",
+    "reveal-studio-upscaling-pro",
     "robot-structural-analysis-0058",
     "rscode",
     "sculta",
