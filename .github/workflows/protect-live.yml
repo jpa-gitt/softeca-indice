@@ -122,6 +122,11 @@ jobs:
               sys.exit(0)
           subprocess.check_call(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"])
           subprocess.check_call(["git", "config", "user.name", "github-actions[bot]"])
-          subprocess.check_call(["git", "commit", "-m", "Restaura o índice. Uma gravação tinha diminuído a lista."])
+          commit_msg = (
+              "Restaura o índice. Uma gravação tinha diminuído a lista."
+              if shrink
+              else f"Aplica delta no índice ({len(live['versions'])} versões, {len(live['add'])} fichas novas)"
+          )
+          subprocess.check_call(["git", "commit", "-m", commit_msg])
           subprocess.check_call(["git", "push", "origin", "HEAD"])
           PY
