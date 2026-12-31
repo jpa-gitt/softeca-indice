@@ -1,6 +1,6 @@
 {
   "scan": "28 de dezembro de 2026",
-  "updated": "2026-12-30T11:39:21Z",
+  "updated": "2026-12-31T17:15:35Z",
   "ciclo": 16,
   "estado": "INCOMPLETO",
   "janela": {
@@ -1559,6 +1559,11 @@
       "8.70.6150"
     ],
     [
+      "hydra-launcher",
+      "4.4.3",
+      "5.0.4"
+    ],
+    [
       "hydrus",
       "698",
       "699"
@@ -2347,6 +2352,11 @@
       "patrizio-bekerle-qown-notes",
       "26.12.9",
       "26.12.10"
+    ],
+    [
+      "paul-falstad-circuit-js",
+      "5.0.6",
+      "5.1.0"
     ],
     [
       "pazu-streamget-all-in-one-video-downloader",
