@@ -1,6 +1,6 @@
 {
   "baseline": "2026-09-26",
-  "updated": "2026-12-30T11:39:21Z",
+  "updated": "2026-12-31T17:15:35Z",
   "scan": "28 de dezembro de 2026",
   "versions": {
     "4k-software-4k-downloader": "6.6.4",
@@ -68,7 +68,7 @@
     "helicon": "0.21.0",
     "hsx-nanovisuality": "1.0.3",
     "hurl-choose-a-browser": "0.10.1",
-    "hydra-launcher": "4.4.3",
+    "hydra-launcher": "5.0.4",
     "infrawizard": "26.2.0",
     "intraweb": "16.2.7",
     "advanced-systemcare-ultimate": "19.0.0.31",
@@ -589,7 +589,7 @@
     "aescripts-delay-motion-pro": "2.0.0",
     "aescripts-influx-for-after-effects": "1.7.1",
     "hdclone": "17.0.1.1",
-    "paul-falstad-circuit-js": "5.0.6",
+    "paul-falstad-circuit-js": "5.1.0",
     "wscc": "10.0.5.3",
     "wing-ftp-server": "8.2.9",
     "vovsoft-merge-audio-files": "1.4",
@@ -9338,6 +9338,11 @@
       "8.70.6150"
     ],
     [
+      "hydra-launcher",
+      "4.4.3",
+      "5.0.4"
+    ],
+    [
       "hydrus",
       "698",
       "699"
@@ -10126,6 +10131,11 @@
       "patrizio-bekerle-qown-notes",
       "26.12.9",
       "26.12.10"
+    ],
+    [
+      "paul-falstad-circuit-js",
+      "5.0.6",
+      "5.1.0"
     ],
     [
       "pazu-streamget-all-in-one-video-downloader",
