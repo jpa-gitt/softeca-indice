@@ -1,6 +1,6 @@
 {
   "baseline": "2026-09-26",
-  "updated": "2026-12-31T17:15:35Z",
+  "updated": "2027-01-02T12:10:29Z",
   "scan": "28 de dezembro de 2026",
   "versions": {
     "4k-software-4k-downloader": "6.6.4",
@@ -459,7 +459,7 @@
     "ant-download-manager": "2.18.3.98615",
     "ahnenblatt": "5.2.0.1",
     "watchdog-anti-virus": "1.9.122",
-    "remo-recover": "6.1.0.18",
+    "remo-recover": "6.1.0.20",
     "proficad": "14.1.7",
     "trimble-tekla-structures-0002": "2026 SP6",
     "adobe-substance-3d-sampler-0005": "6.1.1.11582",
@@ -523,7 +523,7 @@
     "no-faff-installerclean": "3.9.0",
     "pvs-studio": "8.02.113575.2409",
     "karaosoft-karma": "2027.0.46",
-    "careueyes": "2.7.2",
+    "careueyes": "2.8.1",
     "intel-extreme-tuning-utility": "10.0.1.248",
     "libreoffice": "26.8.3",
     "marti-climent-wingetui": "2027.1.0",
@@ -1663,7 +1663,7 @@
     "pi-agent": "1.10.0",
     "picocrypt": "3.0",
     "piping-systems-fluidflow-3-44": "3.54",
-    "pixologic-zbrush-0001": "2027.1",
+    "pixologic-zbrush-0001": "2027.1.1",
     "pointdev-ideal-administration": "27.0.1",
     "power-user": "2612.1.0",
     "progecad": "27.0.6.11",
@@ -2190,7 +2190,10 @@
     "onecommander-pro": "4.0.0.0",
     "oxygen-xml-editor": "29.0",
     "pegasun-system-utilities": "11.1.0",
-    "realtek-hd-audio-drivers": "6.0.10026.1"
+    "realtek-hd-audio-drivers": "6.0.10026.1",
+    "decsoft-app-builder": "2027.1",
+    "decsoft-html-compiler": "2027.1",
+    "vovsoft-audio-to-lyrics-converter": "1.5"
   },
   "add": [
     [
@@ -7784,6 +7787,46 @@
       "Reveal Studio Upscaling PRO (1.0)",
       "utilitarios",
       0
+    ],
+    [
+      "distinct-ai-vector-fx",
+      "Distinct AI Vector FX",
+      "1.1.1.31",
+      "Distinct AI Vector FX (1.1.1.31)",
+      "utilitarios",
+      0
+    ],
+    [
+      "echo-stt",
+      "Echo STT",
+      "0.8.25",
+      "Echo STT (0.8.25)",
+      "utilitarios",
+      0
+    ],
+    [
+      "jagichan-rubato",
+      "RUBATO",
+      "2.0.0",
+      "RUBATO (2.0.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "midicrypt",
+      "MIDICrypt",
+      "1.0",
+      "MIDICrypt (1.0)",
+      "utilitarios",
+      0
+    ],
+    [
+      "neural-pixel",
+      "Neural Pixel",
+      "0.11.4",
+      "Neural Pixel (0.11.4)",
+      "utilitarios",
+      0
     ]
   ],
   "bumps": [
@@ -8453,6 +8496,11 @@
       "2.0.6"
     ],
     [
+      "careueyes",
+      "2.7.2",
+      "2.8.1"
+    ],
+    [
       "carifred-wau-manager",
       "3.8.7.0",
       "3.9.0.0"
@@ -8721,6 +8769,16 @@
       "deadhash",
       "3.0.0",
       "3.1.0"
+    ],
+    [
+      "decsoft-app-builder",
+      "2026.27",
+      "2027.1"
+    ],
+    [
+      "decsoft-html-compiler",
+      "2026.10",
+      "2027.1"
     ],
     [
       "deflemask",
@@ -10188,6 +10246,11 @@
       "5.28.3.1510"
     ],
     [
+      "pixologic-zbrush-0001",
+      "2027.1",
+      "2027.1.1"
+    ],
+    [
       "plexim-plecs-standalone",
       "4.9.5",
       "5.0.10"
@@ -10336,6 +10399,11 @@
       "reg-organizer",
       "9.94",
       "10.0.1"
+    ],
+    [
+      "remo-recover",
+      "6.1.0.18",
+      "6.1.0.20"
     ],
     [
       "reqable",
@@ -11028,6 +11096,11 @@
       "0.7.3"
     ],
     [
+      "vovsoft-audio-to-lyrics-converter",
+      "1.4",
+      "1.5"
+    ],
+    [
       "vovsoft-hide-files",
       "10.0",
       "10.2"
@@ -11394,6 +11467,8 @@
     "chcnav-geomatics-office",
     "cmissync",
     "crow-backup",
+    "distinct-ai-vector-fx",
+    "echo-stt",
     "edm-ghost-production-phantomic-0002",
     "emtec-zoc",
     "filee",
@@ -11407,17 +11482,20 @@
     "igvision-fast-downloader",
     "imagerestoreai-premium",
     "input-observer",
+    "jagichan-rubato",
     "kali-linux",
     "kograde-suite",
     "lucas-chess-r",
     "lumabar",
     "lunia-tech",
     "maxon-redshift-renderer-0016",
+    "midicrypt",
     "modern-registry-editor",
     "motion-bro",
     "mouse-axis-locker",
     "mr-office",
     "muse-0015",
+    "neural-pixel",
     "octane-render-for-cinema-4d",
     "octane-render-for-houdini",
     "olived",
