@@ -1,6 +1,6 @@
 {
   "scan": "28 de dezembro de 2026",
-  "updated": "2026-12-31T17:15:35Z",
+  "updated": "2027-01-02T12:10:29Z",
   "ciclo": 16,
   "estado": "INCOMPLETO",
   "janela": {
@@ -674,6 +674,11 @@
       "2.0.6"
     ],
     [
+      "careueyes",
+      "2.7.2",
+      "2.8.1"
+    ],
+    [
       "carifred-wau-manager",
       "3.8.7.0",
       "3.9.0.0"
@@ -942,6 +947,16 @@
       "deadhash",
       "3.0.0",
       "3.1.0"
+    ],
+    [
+      "decsoft-app-builder",
+      "2026.27",
+      "2027.1"
+    ],
+    [
+      "decsoft-html-compiler",
+      "2026.10",
+      "2027.1"
     ],
     [
       "deflemask",
@@ -2409,6 +2424,11 @@
       "5.28.3.1510"
     ],
     [
+      "pixologic-zbrush-0001",
+      "2027.1",
+      "2027.1.1"
+    ],
+    [
       "plexim-plecs-standalone",
       "4.9.5",
       "5.0.10"
@@ -2557,6 +2577,11 @@
       "reg-organizer",
       "9.94",
       "10.0.1"
+    ],
+    [
+      "remo-recover",
+      "6.1.0.18",
+      "6.1.0.20"
     ],
     [
       "reqable",
@@ -3247,6 +3272,11 @@
       "voicebox",
       "0.7.1",
       "0.7.3"
+    ],
+    [
+      "vovsoft-audio-to-lyrics-converter",
+      "1.4",
+      "1.5"
     ],
     [
       "vovsoft-hide-files",
@@ -4001,6 +4031,22 @@
       0
     ],
     [
+      "distinct-ai-vector-fx",
+      "Distinct AI Vector FX",
+      "1.1.1.31",
+      "Distinct AI Vector FX (1.1.1.31)",
+      "utilitarios",
+      0
+    ],
+    [
+      "echo-stt",
+      "Echo STT",
+      "0.8.25",
+      "Echo STT (0.8.25)",
+      "utilitarios",
+      0
+    ],
+    [
       "edm-ghost-production-phantomic-0002",
       "EDM Ghost Production Phantomic",
       "1.1.1",
@@ -4105,6 +4151,14 @@
       0
     ],
     [
+      "jagichan-rubato",
+      "RUBATO",
+      "2.0.0",
+      "RUBATO (2.0.0)",
+      "utilitarios",
+      0
+    ],
+    [
       "kali-linux",
       "Kali Linux",
       "2026.4",
@@ -4153,6 +4207,14 @@
       0
     ],
     [
+      "midicrypt",
+      "MIDICrypt",
+      "1.0",
+      "MIDICrypt (1.0)",
+      "utilitarios",
+      0
+    ],
+    [
       "modern-registry-editor",
       "Modern Registry Editor",
       "0.3.0",
@@ -4190,6 +4252,14 @@
       "2018.1.1.6",
       "Adobe Muse CC (2018.1.1.6)",
       "programacao",
+      0
+    ],
+    [
+      "neural-pixel",
+      "Neural Pixel",
+      "0.11.4",
+      "Neural Pixel (0.11.4)",
+      "utilitarios",
       0
     ],
     [
@@ -4617,6 +4687,8 @@
     "chcnav-geomatics-office",
     "cmissync",
     "crow-backup",
+    "distinct-ai-vector-fx",
+    "echo-stt",
     "edm-ghost-production-phantomic-0002",
     "emtec-zoc",
     "filee",
@@ -4630,17 +4702,20 @@
     "igvision-fast-downloader",
     "imagerestoreai-premium",
     "input-observer",
+    "jagichan-rubato",
     "kali-linux",
     "kograde-suite",
     "lucas-chess-r",
     "lumabar",
     "lunia-tech",
     "maxon-redshift-renderer-0016",
+    "midicrypt",
     "modern-registry-editor",
     "motion-bro",
     "mouse-axis-locker",
     "mr-office",
     "muse-0015",
+    "neural-pixel",
     "octane-render-for-cinema-4d",
     "octane-render-for-houdini",
     "olived",
